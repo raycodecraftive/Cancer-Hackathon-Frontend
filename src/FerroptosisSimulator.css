@@ -1,0 +1,22 @@
+.simulator-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.heatmap-container {
+  display: flex;
+  justify-content: center;
+}
+
+.legend-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+}
